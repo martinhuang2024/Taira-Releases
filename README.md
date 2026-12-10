@@ -2,7 +2,7 @@
 
 Taira 可以透過手機、平板或另一台電腦遠端操作自己的 Mac／Windows 電腦。
 
-目前版本：1.2.141
+目前版本：1.2.142
 
 ## 下載
 
@@ -10,6 +10,12 @@ Taira 可以透過手機、平板或另一台電腦遠端操作自己的 Mac／W
 - Mac（Apple 晶片、macOS 14 或更新版本）：[下載 Taira.dmg](https://raw.githubusercontent.com/martinhuang2024/Taira-Releases/main/Taira.dmg)
 
 已安裝 Taira 的話，可以直接在程式裡按「檢查更新」。
+
+## 1.2.142 更新內容
+
+- 修正被惡意或異常連線弄當的問題：先前同一個 Tailscale 網路裡的裝置不用登入，送出格式奇怪的訊息或網址就能讓 Taira 停止運作。
+- Taira 意外當掉後，Mac 與 Windows 版都會自動重新啟動，不用再手動打開；只有短時間內反覆當掉時才會停止重試，避免一直重開。
+- 不需要重新設定；更新後直接使用即可。
 
 ## 1.2.141 更新內容
 
