@@ -2,7 +2,7 @@
 
 Taira 可以透過手機、平板或另一台電腦遠端操作自己的 Mac／Windows 電腦。
 
-目前版本：1.2.143
+目前版本：1.2.144
 
 ## 下載
 
@@ -10,6 +10,11 @@ Taira 可以透過手機、平板或另一台電腦遠端操作自己的 Mac／W
 - Mac（Apple 晶片、macOS 14 或更新版本）：[下載 Taira.dmg](https://raw.githubusercontent.com/martinhuang2024/Taira-Releases/main/Taira.dmg)
 
 已安裝 Taira 的話，可以直接在程式裡按「檢查更新」。
+
+## 1.2.144 更新內容
+
+- 加強 Passkey 登入的安全性：有人短時間內大量發出登入請求時，不會再把正在登入的人擠掉；同一個來源同時能等待的登入次數也有上限。
+- 不需要重新設定；更新後直接使用即可。
 
 ## 1.2.143 更新內容
 
