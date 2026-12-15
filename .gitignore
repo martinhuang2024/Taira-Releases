@@ -1,0 +1,8 @@
+# 安裝檔放 GitHub Releases，不進 git。
+# TairaSetup.msi 是給 Windows <=1.2.145 舊版更新用的過渡期鏡像。
+*.msi
+!/TairaSetup.msi
+*.dmg
+*.exe
+*.zip
+patches/
