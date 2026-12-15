@@ -3,13 +3,13 @@
     <channel>
         <title>Taira</title>
         <item>
-            <title>1.2.145</title>
-            <pubDate>Sun, 13 Dec 2026 22:47:39 +0800</pubDate>
-            <sparkle:version>1.2.145</sparkle:version>
-            <sparkle:shortVersionString>1.2.145</sparkle:shortVersionString>
+            <title>1.2.146</title>
+            <pubDate>Tue, 15 Dec 2026 09:25:34 +0000</pubDate>
+            <sparkle:version>1.2.146</sparkle:version>
+            <sparkle:shortVersionString>1.2.146</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/martinhuang2024/Taira-Releases/main/Taira.dmg" length="31414882" type="application/octet-stream" sparkle:edSignature="eJLjzDvG5H40H/4t/oEQUmb3Vrz39hy+QJvYwcxcYVxsyeB2EvI/7ByQC0AgCKbVNeV8m2z/nNOsYCNusrW5Ag=="/>
+            <enclosure url="https://github.com/martinhuang2024/Taira-Releases/releases/download/v1.2.146/Taira.dmg" length="31788909" type="application/octet-stream" sparkle:edSignature="6I01r0+XMtmRhfjAr05UU8svPxH01b9gS7BTLMgSqleRgmryTCe6wXs764BIQMyvb78++uNJwUx3vKkHFSGmCQ=="/>
         </item>
     </channel>
 </rss>
